@@ -1,11 +1,7 @@
 {
   "rewrites": [
     {
-      "source": "/presentation",
-      "destination": "/presentation.html"
-    },
-    {
-      "source": "/((?!presentation\\.html|.*\\..*).*)",
+      "source": "/((?!.*\\..*).*)",
       "destination": "/index.html"
     }
   ]
